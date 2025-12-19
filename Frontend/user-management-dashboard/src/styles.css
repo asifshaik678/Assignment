@@ -1,0 +1,21 @@
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+input {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+button {
+    margin-top: 10px;
+}
